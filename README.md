@@ -25,6 +25,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/adi-tya45/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/adi-tya45/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/adi-tya45/Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
