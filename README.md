@@ -8,11 +8,13 @@
 | [0014-longest-common-prefix](https://github.com/adi-tya45/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/adi-tya45/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adi-tya45/Leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/adi-tya45/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adi-tya45/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/adi-tya45/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/adi-tya45/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,4 +50,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adi-tya45/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/adi-tya45/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
